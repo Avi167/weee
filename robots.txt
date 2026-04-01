@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nimsdentalclinic.com.np/sitemap.xml
